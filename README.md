@@ -10,7 +10,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)
 [![Express](https://img.shields.io/badge/Express.js-4.x-white?logo=express)](https://expressjs.com/)
 
-[**Explore Documentation**](docs/README.md) · [**Report Bug**](https://github.com/TSR0705/Exposur/issues) · [**Request Feature**](https://github.com/TSR0705/Exposur/issues)
+[**Explore Documentation**](docs/README.md) · [**Report Bug**](https://github.com/TSR0705/exposur/issues) · [**Request Feature**](https://github.com/TSR0705/exposur/issues)
 
 </div>
 
